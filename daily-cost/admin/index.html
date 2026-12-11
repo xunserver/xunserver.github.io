@@ -2,11 +2,41 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
+    <script>(() => {
+  try {
+    const themeKey = "xunserver-theme";
+    const legacyKeys = ["filehub-theme","life-vault-theme","shuati-theme","blog-theme"];
+    const system = () => (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    let theme = localStorage.getItem(themeKey);
+    if (theme !== "dark" && theme !== "light") {
+      for (const key of legacyKeys) {
+        const value = localStorage.getItem(key);
+        if (value === "dark" || value === "light") {
+          theme = value;
+          localStorage.setItem(themeKey, value);
+          break;
+        }
+        if (value === "system") {
+          theme = system();
+          localStorage.setItem(themeKey, theme);
+          break;
+        }
+      }
+    }
+    document.documentElement.classList.toggle("dark", theme === "dark" || (theme !== "light" && system() === "dark"));
+  } catch {
+    try {
+      document.documentElement.classList.toggle("dark", matchMedia("(prefers-color-scheme: dark)").matches);
+    } catch {
+      /* no document or no matchMedia: nothing to paint yet */
+    }
+  }
+})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#fafafa" />
     <title>应用管理 · 每日花销</title>
-    <script type="module" crossorigin src="/daily-cost/assets/main-CCGSL7yt.js"></script>
-    <link rel="stylesheet" crossorigin href="/daily-cost/assets/main-CnNzYtI2.css">
+    <script type="module" crossorigin src="/daily-cost/assets/main-aaHM-mGM.js"></script>
+    <link rel="stylesheet" crossorigin href="/daily-cost/assets/main-OQfKAGc3.css">
   </head>
   <body>
     <div id="root"></div>
