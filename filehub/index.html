@@ -2,34 +2,42 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
+    <script>(() => {
+  try {
+    const themeKey = "xunserver-theme";
+    const legacyKeys = ["filehub-theme","life-vault-theme","shuati-theme","blog-theme"];
+    const system = () => (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    let theme = localStorage.getItem(themeKey);
+    if (theme !== "dark" && theme !== "light") {
+      for (const key of legacyKeys) {
+        const value = localStorage.getItem(key);
+        if (value === "dark" || value === "light") {
+          theme = value;
+          localStorage.setItem(themeKey, value);
+          break;
+        }
+        if (value === "system") {
+          theme = system();
+          localStorage.setItem(themeKey, theme);
+          break;
+        }
+      }
+    }
+    document.documentElement.classList.toggle("dark", theme === "dark" || (theme !== "light" && system() === "dark"));
+  } catch {
+    try {
+      document.documentElement.classList.toggle("dark", matchMedia("(prefers-color-scheme: dark)").matches);
+    } catch {
+      /* no document or no matchMedia: nothing to paint yet */
+    }
+  }
+})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#171717" />
     <meta name="description" content="FileHub：公开文件、加密下载与 OpenClash 订阅的独立分发中心" />
     <title>FileHub · 文件分发中心</title>
-    <script>
-      (() => {
-        try {
-          const legacy = ['filehub-theme', 'life-vault-theme', 'shuati-theme']
-          let theme = localStorage.getItem('xunserver-theme')
-          if (theme !== 'dark' && theme !== 'light') {
-            for (const name of legacy) {
-              const value = localStorage.getItem(name)
-              if (value === 'dark' || value === 'light') {
-                theme = value
-                localStorage.setItem('xunserver-theme', value)
-                break
-              }
-            }
-          }
-          const dark = theme === 'dark' || (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
-          document.documentElement.classList.toggle('dark', dark)
-        } catch {
-          document.documentElement.classList.toggle('dark', matchMedia('(prefers-color-scheme: dark)').matches)
-        }
-      })()
-    </script>
-    <script type="module" crossorigin src="/filehub/assets/index-BW3axOGe.js"></script>
-    <link rel="stylesheet" crossorigin href="/filehub/assets/index-Du9KGmDT.css">
+    <script type="module" crossorigin src="/filehub/assets/index-DDE8zTjX.js"></script>
+    <link rel="stylesheet" crossorigin href="/filehub/assets/index-CZih12kK.css">
   </head>
   <body>
     <div id="root"></div>
