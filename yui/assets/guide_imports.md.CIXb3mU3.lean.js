@@ -1,0 +1,1 @@
+import{G as e,W as t,it as n,t as r}from"./chunks/framework.uNt2odCc.js";var i=JSON.parse(`{"title":"按需与全量导入","description":"","frontmatter":{},"headers":[],"relativePath":"guide/imports.md","filePath":"guide/imports.md"}`),a=r({name:`guide/imports.md`},[[`render`,function(r,i,a,o,s,c){return n(),t(`div`,null,[...i[0]||=[e("",23)]])}]]);export{i as __pageData,a as default};

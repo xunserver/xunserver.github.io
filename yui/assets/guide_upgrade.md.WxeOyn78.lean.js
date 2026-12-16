@@ -1,0 +1,1 @@
+import{G as e,W as t,it as n,t as r}from"./chunks/framework.uNt2odCc.js";var i=JSON.parse(`{"title":"升级与回退","description":"","frontmatter":{},"headers":[],"relativePath":"guide/upgrade.md","filePath":"guide/upgrade.md"}`),a=r({name:`guide/upgrade.md`},[[`render`,function(r,i,a,o,s,c){return n(),t(`div`,null,[...i[0]||=[e("",13)]])}]]);export{i as __pageData,a as default};

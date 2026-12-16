@@ -1,0 +1,1 @@
+import{G as e,W as t,it as n,t as r}from"./chunks/framework.uNt2odCc.js";var i=JSON.parse(`{"title":"指南总览","description":"","frontmatter":{},"headers":[],"relativePath":"guide/index.md","filePath":"guide/index.md"}`),a=r({name:`guide/index.md`},[[`render`,function(r,i,a,o,s,c){return n(),t(`div`,null,[...i[0]||=[e("",6)]])}]]);export{i as __pageData,a as default};

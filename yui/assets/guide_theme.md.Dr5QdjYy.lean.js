@@ -1,0 +1,1 @@
+import{G as e,W as t,it as n,t as r}from"./chunks/framework.uNt2odCc.js";var i=JSON.parse(`{"title":"主题与 token","description":"","frontmatter":{},"headers":[],"relativePath":"guide/theme.md","filePath":"guide/theme.md"}`),a=r({name:`guide/theme.md`},[[`render`,function(r,i,a,o,s,c){return n(),t(`div`,null,[...i[0]||=[e("",21)]])}]]);export{i as __pageData,a as default};

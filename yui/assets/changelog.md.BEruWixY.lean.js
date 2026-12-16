@@ -1,0 +1,1 @@
+import{G as e,W as t,it as n,t as r}from"./chunks/framework.uNt2odCc.js";var i=JSON.parse(`{"title":"变更记录","description":"","frontmatter":{},"headers":[],"relativePath":"changelog.md","filePath":"changelog.md"}`),a=r({name:`changelog.md`},[[`render`,function(r,i,a,o,s,c){return n(),t(`div`,null,[...i[0]||=[e("",14)]])}]]);export{i as __pageData,a as default};

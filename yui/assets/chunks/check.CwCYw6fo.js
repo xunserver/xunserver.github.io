@@ -1,0 +1,1 @@
+var e={id:`check`,nodes:[{tag:`path`,d:`M4 12l5 5L20 6`}]};export{e as t};

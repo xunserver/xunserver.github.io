@@ -1,0 +1,1 @@
+function e(){let e=new Map,t=1,n=t=>{let n=e.get(t);n!==void 0&&(e.delete(t),clearTimeout(n))};return{schedule(r,i=0){let a=t;t+=1;let o=setTimeout(()=>{e.has(a)&&(e.delete(a),r())},Number.isFinite(i)&&i>0?i:0);return e.set(a,o),()=>n(a)},cancelAll(){for(let t of[...e.values()])clearTimeout(t);e.clear()},get activeCount(){return e.size}}}export{e as t};
