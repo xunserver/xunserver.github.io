@@ -145,18 +145,10 @@
       ]
     },
     {
-      "name": "家宽出口",
-      "type": "select",
-      "proxies": [
-        "洛杉矶家宽"
-      ]
-    },
-    {
-      "name": "节点选择",
+      "name": "家宽入口",
       "type": "select",
       "proxies": [
         "自动选择",
-        "大流量",
         "美国地区",
         "欧洲地区",
         "日本地区",
@@ -173,11 +165,40 @@
       ]
     },
     {
-      "name": "家宽入口",
+      "name": "家宽出口",
+      "type": "select",
+      "proxies": [
+        "洛杉矶家宽"
+      ]
+    },
+    {
+      "name": "稳定节点",
+      "type": "select",
+      "proxies": [
+        "家宽出口",
+        "美国地区",
+        "欧洲地区",
+        "日本地区",
+        "台湾地区",
+        "香港地区",
+        "DIRECT",
+        "REJECT"
+      ],
+      "use": [
+        "ss1",
+        "ss2",
+        "paofu",
+        "peiqian"
+      ]
+    },
+    {
+      "name": "节点选择",
       "type": "select",
       "proxies": [
         "自动选择",
-        "节点选择",
+        "大流量",
+        "稳定节点",
+        "家宽出口",
         "美国地区",
         "欧洲地区",
         "日本地区",
@@ -198,6 +219,7 @@
       "type": "select",
       "proxies": [
         "家宽出口",
+        "稳定节点",
         "美国地区",
         "欧洲地区",
         "日本地区",
@@ -218,6 +240,7 @@
       "type": "select",
       "proxies": [
         "家宽出口",
+        "稳定节点",
         "美国地区",
         "欧洲地区",
         "日本地区",
@@ -238,6 +261,7 @@
       "type": "select",
       "proxies": [
         "家宽出口",
+        "稳定节点",
         "美国地区",
         "欧洲地区",
         "日本地区",
@@ -258,6 +282,7 @@
       "type": "select",
       "proxies": [
         "家宽出口",
+        "稳定节点",
         "美国地区",
         "欧洲地区",
         "日本地区",
@@ -277,8 +302,8 @@
       "name": "香港券商",
       "type": "select",
       "proxies": [
-        "家宽出口",
         "香港地区",
+        "家宽出口",
         "节点选择",
         "自动选择",
         "DIRECT",
@@ -296,6 +321,7 @@
       "type": "select",
       "proxies": [
         "家宽出口",
+        "稳定节点",
         "美国地区",
         "欧洲地区",
         "日本地区",
@@ -316,28 +342,12 @@
       "type": "select",
       "proxies": [
         "家宽出口",
+        "稳定节点",
         "美国地区",
         "欧洲地区",
         "日本地区",
         "台湾地区",
         "香港地区",
-        "节点选择",
-        "自动选择",
-        "DIRECT",
-        "REJECT"
-      ],
-      "use": [
-        "ss1",
-        "ss2",
-        "paofu",
-        "peiqian"
-      ]
-    },
-    {
-      "name": "漏网之鱼",
-      "type": "select",
-      "proxies": [
-        "节点选择",
         "DIRECT",
         "REJECT"
       ],
@@ -365,8 +375,8 @@
       "name": "全局拦截",
       "type": "select",
       "proxies": [
-        "DIRECT",
         "REJECT",
+        "DIRECT",
         "自动选择"
       ]
     }
@@ -544,7 +554,7 @@
     "version": 1,
     "cipher": "AES-GCM",
     "tagLength": 128,
-    "iv": "el3fwiZJoEa0Lago",
-    "ciphertext": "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"
+    "iv": "U36d2gKi3h8ZzlGS",
+    "ciphertext": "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"
   }
 }
